@@ -9,7 +9,8 @@ See guide here, https://github.com/Billmate/billmate-checkout-for-woocommerce/wi
 
 3. Create a new release
 
-4. Verify that the new release have been successfully deployed to WordPress SVN
-Check the following url: 
+4. Verify that the new release have been successfully deployed to WordPress SVN.
+    * Progress of the deployment can be found in the following Github Action: https://github.com/Billmate/billmate-checkout-for-woocommerce/actions?query=workflow%3A%22Publish+plugin+to+wordpress.org%2Fplugins%2F%22
+    * Check the it have been successfully deployed to: https://wordpress.org/plugins/billmate-checkout-for-woocommerce/
 
 5. Test to update a store using the built in updater to make sure nothing breaks.
